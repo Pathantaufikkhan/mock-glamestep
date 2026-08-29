@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VÉRANO — Timeless Style. Signature Presence. | Luxury E-Commerce UI/UX Case Study</title>
+  <meta name="description" content="High-fidelity luxury e-commerce UI/UX design case study for VÉRANO — premium footwear and timepieces. Designed by world-class UI/UX agency.">
+  
+  <!-- Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-view-mode="presentation">
+
+  <!-- =========================================================================
+       AGENCY CASE STUDY TOP BAR & SCREEN SWITCHER
+       ========================================================================= -->
+  <header class="deck-header">
+    <div class="deck-brand">
+      <div class="deck-logo">VÉRANO</div>
+      <span class="deck-badge">Design Case Study</span>
+    </div>
+
+    <div class="deck-nav-pills">
+      <button class="deck-pill active" data-screen="01">01 Homepage</button>
+      <button class="deck-pill" data-screen="02">02 Shoes PLP</button>
+      <button class="deck-pill" data-screen="03">03 Watches PLP</button>
+      <button class="deck-pill" data-screen="04">04 Product PDP</button>
+      <button class="deck-pill" data-screen="05">05 Cart</button>
+      <button class="deck-pill" data-screen="06">06 Checkout</button>
+      <button class="deck-pill" data-screen="07">07 Mobile Home</button>
+      <button class="deck-pill" data-screen="08">08 Mobile PDP</button>
+    </div>
+
+    <div class="deck-actions">
+      <div class="deck-mode-tabs">
+        <button class="deck-mode-btn active" data-mode="presentation">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          Agency Deck
+        </button>
+        <button class="deck-mode-btn" data-mode="live" onclick="scrollToScreen('01')">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Live Preview
+        </button>
+      </div>
+      <a href="#screen-04" class="btn-luxury-ghost">Try Interactive Demo</a>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       HERO CASE STUDY COVER SECTION
+       ========================================================================= -->
+  <section class="case-study-hero">
+    <div class="hero-cs-inner">
+      <div class="cs-agency-tag">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Luxury Fashion & Timepieces E-Commerce
+      </div>
+      <h1 class="cs-main-title">
+        VÉRANO<br>
+        <span>Timeless Style. Signature Presence.</span>
+      </h1>
+      <p class="cs-subtitle">
+        A full-stack, editorial UI/UX e-commerce case study engineered for discerning clientele. Harmonizing Italian shoemaking heritage and high-precision Swiss horology inside an ultra-refined digital flagship.
+      </p>
+
+      <div class="cs-meta-grid">
+        <div class="cs-meta-item">
+          <small>Client</small>
+          <strong>VÉRANO Haute Couture</strong>
+        </div>
+        <div class="cs-meta-item">
+          <small>Discipline</small>
+          <strong>UI/UX, Art Direction, Code</strong>
+        </div>
+        <div class="cs-meta-item">
+          <small>Deliverable</small>
+          <strong>8 Production Ready Screens</strong>
+        </div>
+        <div class="cs-meta-item">
+          <small>Aesthetic</small>
+          <strong>Editorial Luxury & Minimalism</strong>
+        </div>
+      </div>
+
+      <div class="cs-hero-actions">
+        <button class="btn-primary-luxury" onclick="scrollToScreen('01')">
+          Explore Case Study
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn-secondary-luxury" onclick="document.getElementById('design-system').scrollIntoView({behavior: 'smooth'})">
+          View Design System
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       DESIGN SYSTEM FOUNDATION SPEC
+       ========================================================================= -->
+  <section id="design-system" class="design-system-section">
+    <span class="section-label">Design Foundation</span>
+    <h2 class="section-heading">Curated Visual Architecture</h2>
+
+    <div class="ds-grid">
+      <!-- Color Palette -->
+      <div class="ds-card">
+        <h4>01. Master Color Palette</h4>
+        <div class="swatch-row">
+          <div class="swatch black">#0C0D0E<span>Deep Black</span></div>
+          <div class="swatch charcoal">#181A1E<span>Charcoal</span></div>
+          <div class="swatch gold">#D4AF37<span>Champagne</span></div>
+          <div class="swatch champagne">#E5C992<span>Gold Muted</span></div>
+          <div class="swatch ivory">#FBF9F5<span>Warm Ivory</span></div>
+        </div>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
+          Intentional balance of deep obsidian backdrops and champagne gold micro-accents. Never loud; calibrated for restrained luxury.
+        </p>
+      </div>
+
+      <!-- Typography System -->
+      <div class="ds-card">
+        <h4>02. Editorial Typography</h4>
+        <div class="typo-spec">
+          <div class="typo-sample-serif">Cormorant Garamond Display</div>
+          <div class="typo-sample-sans">Plus Jakarta Sans — 0.22em Tracking</div>
+        </div>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-top: 1rem;">
+          Pairing aristocratic high-contrast serifs for storytelling with geometric grotesque sans-serifs for razor-sharp checkout ergonomics.
+        </p>
+      </div>
+
+      <!-- UI Tokens & Principles -->
+      <div class="ds-card">
+        <h4>03. Craftsmanship Principles</h4>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.85rem; color: var(--text-secondary);">
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--accent-champagne);">◆</span> <strong>Generous Whitespace:</strong> Spatial breathing room mirroring physical luxury boutiques.</li>
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--accent-champagne);">◆</span> <strong>Tactile Micro-interactions:</strong> Smooth 0.4s cubic-bezier feedback on every touchpoint.</li>
+          <li style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: var(--accent-champagne);">◆</span> <strong>Unified Omnichannel:</strong> Seamless parity across 4K desktop and mobile viewports.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8 PRODUCTION SCREENS PRESENTATION
+       ========================================================================= -->
+  <main class="screens-presentation">
+
+    <!-- =====================================================================
+         SCREEN 01 — HOMEPAGE (Desktop)
+         ===================================================================== -->
+    <section id="screen-01" class="screen-module" data-screen-num="01">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">01</span>
+          <div>
+            <h2 class="screen-module-title">Desktop Flagship Homepage</h2>
+            <p class="screen-module-desc">Full-width editorial hero, category curation, 4-column product showcase, split brand storytelling, and customer testimonials.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Desktop 1440px</span>
+          <span class="screen-tag">Interactive Store</span>
+        </div>
+      </div>
+
+      <!-- Laptop / Browser Frame -->
+      <div class="device-frame-browser">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="browser-dot red"></span>
+            <span class="browser-dot yellow"></span>
+            <span class="browser-dot green"></span>
+          </div>
+          <div class="browser-url-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            https://www.veranocouture.com
+          </div>
+          <div class="browser-actions">
+            <span>—</span><span>□</span><span>✕</span>
+          </div>
+        </div>
+
+        <!-- Real Working Screen 01 Content -->
+        <div class="storefront-container">
+          
+          <!-- Announcement Bar -->
+          <div class="store-announcement">
+            <span>FREE COMPLIMENTARY SHIPPING</span> ON ALL ORDERS OVER $100 &bull; WORLDWIDE EXPRESS DUTIES INCLUDED
+          </div>
+
+          <!-- Store Navigation -->
+          <nav class="store-nav">
+            <div class="store-logo">VÉRANO</div>
+            <ul class="store-nav-links">
+              <li><a href="#screen-01" class="store-nav-link active">Home</a></li>
+              <li><a href="#screen-02" class="store-nav-link">Shoes</a></li>
+              <li><a href="#screen-03" class="store-nav-link">Watches</a></li>
+              <li><a href="#screen-02" class="store-nav-link">New Arrivals</a></li>
+              <li><a href="#screen-03" class="store-nav-link">Collections</a></li>
+              <li><a href="#design-system" class="store-nav-link">About</a></li>
+            </ul>
+            <div class="store-nav-actions">
+              <button class="store-action-btn" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+              <button class="store-action-btn" title="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+              <button class="store-action-btn" title="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+              <button class="store-action-btn" onclick="scrollToScreen('05')" title="Shopping Bag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                <span class="cart-count-badge">2</span>
+              </button>
+            </div>
+          </nav>
+
+          <!-- Cinematic Hero -->
+          <div class="store-hero">
+            <img src="images/hero.jpg" alt="VÉRANO Footwear and Horology Editorial" class="store-hero-bg">
+            <div class="store-hero-overlay"></div>
+            <div class="store-hero-content">
+              <span class="store-hero-tag">Maison de Luxe 2026 Collection</span>
+              <h1 class="store-hero-title">TIMELESS STYLE.<br>UNFORGETTABLE PRESENCE.</h1>
+              <p class="store-hero-desc">Discover premium footwear and watches designed for those who define their own style with unwavering confidence.</p>
+              <div class="store-hero-btns">
+                <button class="btn-store-primary" onclick="scrollToScreen('02')">SHOP SHOES</button>
+                <button class="btn-store-secondary" onclick="scrollToScreen('03')">SHOP WATCHES</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category Trio Cards -->
+          <section class="store-categories-section">
+            <div class="section-header-row">
+              <h2 class="section-title">EXPLORE THE COLLECTION</h2>
+              <span class="section-view-all">Autunno / Inverno Lineup</span>
+            </div>
+            <div class="category-trio-grid">
+              <div class="category-card" onclick="scrollToScreen('02')">
+                <img src="images/shoe-sneaker.jpg" alt="Footwear Collection" class="category-card-img">
+                <div class="category-card-overlay">
+                  <h3 class="category-card-title">SHOES</h3>
+                  <span class="category-card-link">Explore Footwear <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+              <div class="category-card" onclick="scrollToScreen('03')">
+                <img src="images/watch-chrono.jpg" alt="Timepieces Collection" class="category-card-img">
+                <div class="category-card-overlay">
+                  <h3 class="category-card-title">WATCHES</h3>
+                  <span class="category-card-link">Explore Timepieces <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+              <div class="category-card" onclick="scrollToScreen('04')">
+                <img src="images/shoe-runner.jpg" alt="New Releases" class="category-card-img">
+                <div class="category-card-overlay">
+                  <h3 class="category-card-title">NEW ARRIVALS</h3>
+                  <span class="category-card-link">View Latest Drops <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Featured Products 4-Column Grid -->
+          <section class="store-products-section">
+            <div class="section-header-row">
+              <h2 class="section-title">CURATED FOR YOU</h2>
+              <a href="#screen-02" class="section-view-all">View All Products <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+            <div class="product-grid-4">
+              <!-- Item 1 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-sneaker.jpg" alt="Milano Leather Sneaker" class="product-img">
+                  <span class="product-badge">Bestseller</span>
+                  <button class="product-wishlist-btn active" data-product-id="milano-sneaker"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="milano-sneaker">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="milano-sneaker">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Footwear • Low-Top</span>
+                  <h3 class="product-name">VÉRANO Milano Leather Sneaker</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.9 (142)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$189</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#f5f0e6"></span><span class="color-dot" style="background:#111"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/watch-chrono.jpg" alt="Chronograph Steel" class="product-img">
+                  <span class="product-badge">Iconic</span>
+                  <button class="product-wishlist-btn active" data-product-id="chrono-steel"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="chrono-steel">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="chrono-steel">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Timepiece • Chronograph</span>
+                  <h3 class="product-name">VÉRANO Chronograph Steel</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.9 (128)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$399</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#c0c0c0"></span><span class="color-dot" style="background:#212121"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-loafer.jpg" alt="Executive Loafer" class="product-img">
+                  <span class="product-badge">Handcrafted</span>
+                  <button class="product-wishlist-btn" data-product-id="executive-loafer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="executive-loafer">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="executive-loafer">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Footwear • Loafer</span>
+                  <h3 class="product-name">VÉRANO Executive Loafer</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.8 (89)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$229</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#4a2c11"></span><span class="color-dot" style="background:#111"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-chelsea.jpg" alt="Classic Chelsea Boot" class="product-img">
+                  <span class="product-badge">Calfskin</span>
+                  <button class="product-wishlist-btn" data-product-id="classic-chelsea"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="classic-chelsea">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="classic-chelsea">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Footwear • Boots</span>
+                  <h3 class="product-name">VÉRANO Classic Chelsea Boot</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>5.0 (112)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$249</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#111"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Watch Editorial Split Section -->
+          <section class="editorial-split-section">
+            <div class="editorial-img-col">
+              <img src="images/watch-chrono.jpg" alt="VÉRANO Swiss Engineering Horology" class="editorial-img">
+            </div>
+            <div class="editorial-text-col">
+              <span class="editorial-tag">Precision Horology</span>
+              <h2 class="editorial-heading">CRAFTED TO MARK EVERY MOMENT.</h2>
+              <p class="editorial-p">Precision engineering meets timeless design. Discover watches created for every defining moment, crafted from grade 316L stainless steel with sapphire crystal clarity.</p>
+              <div>
+                <button class="btn-store-primary" onclick="scrollToScreen('03')">EXPLORE WATCHES</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Shoes Editorial Split Section -->
+          <section class="editorial-split-section" style="border-top: none;">
+            <div class="editorial-text-col">
+              <span class="editorial-tag">Sartorial Footwear</span>
+              <h2 class="editorial-heading">STEP INTO YOUR SIGNATURE STYLE.</h2>
+              <p class="editorial-p">Premium materials, considered silhouettes and effortless comfort. Master artisans in Tuscany hand-cut every hide to ensure unmatched durability and an immaculate drape.</p>
+              <div>
+                <button class="btn-store-primary" onclick="scrollToScreen('02')">SHOP SHOES</button>
+              </div>
+            </div>
+            <div class="editorial-img-col">
+              <img src="images/hero.jpg" alt="VÉRANO Footwear Editorial" class="editorial-img">
+            </div>
+          </section>
+
+          <!-- Brand Values 4 Blocks -->
+          <section class="brand-values-section">
+            <div class="values-grid">
+              <div class="value-item">
+                <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <h4 class="value-title">PREMIUM QUALITY</h4>
+                <p class="value-desc">Carefully selected materials sourced sustainably from certified Italian tanneries.</p>
+              </div>
+              <div class="value-item">
+                <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24M14.83 14.83l4.24 4.24M14.83 9.17l4.24-4.24M4.93 19.07l4.24-4.24"/></svg>
+                <h4 class="value-title">CRAFTSMANSHIP</h4>
+                <p class="value-desc">Designed with meticulous attention to every seam, bevel, and polished chamfer.</p>
+              </div>
+              <div class="value-item">
+                <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                <h4 class="value-title">FAST SHIPPING</h4>
+                <p class="value-desc">Reliable tracked express delivery worldwide within 2–4 business days.</p>
+              </div>
+              <div class="value-item">
+                <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                <h4 class="value-title">EASY RETURNS</h4>
+                <p class="value-desc">Simple, complimentary 30-day returns and exchanges with prepaid return labels.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Testimonials -->
+          <section class="testimonials-section">
+            <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+              <span class="section-label">Client Stories</span>
+              <h2 class="section-heading" style="margin-bottom: 0;">WHAT OUR CUSTOMERS SAY</h2>
+            </div>
+            <div class="testimonials-grid">
+              <div class="testimonial-card">
+                <p class="testimonial-quote">"The Chronograph Steel exceeded all my expectations. The weight, the tactile pushers, and the anti-reflective sapphire crystal rival timepieces five times the price."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Julian Vance" class="author-avatar">
+                  <div class="author-info">
+                    <strong>Julian Vance</strong>
+                    <span>Architect & Collector — London</span>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <p class="testimonial-quote">"The Milano Leather Sneakers have that rare buttery Italian leather feel right out of the box with zero break-in period. Absolute perfection."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus Sterling" class="author-avatar">
+                  <div class="author-info">
+                    <strong>Marcus Sterling</strong>
+                    <span>Creative Director — Milan</span>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <p class="testimonial-quote">"VÉRANO has completely redefined modern quiet luxury. The packaging, handwritten note, and impeccable finishing make every unboxing a ceremony."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80" alt="Elena Rostova" class="author-avatar">
+                  <div class="author-info">
+                    <strong>Elena Rostova</strong>
+                    <span>Fashion Editor — Zurich</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Newsletter -->
+          <section class="newsletter-section">
+            <div class="newsletter-inner">
+              <span class="section-label">Private Invitations</span>
+              <h2 class="section-heading" style="font-size: 2.4rem; margin-bottom: 1rem;">JOIN THE INNER CIRCLE</h2>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Get early access to new collections, exclusive releases and private bespoke trunk shows.</p>
+              <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" class="newsletter-input" required>
+                <button type="submit" class="btn-store-primary">SUBSCRIBE</button>
+              </form>
+            </div>
+          </section>
+
+          <!-- Global Footer -->
+          <footer class="store-footer">
+            <div class="footer-grid">
+              <div class="footer-brand">
+                <div class="store-logo">VÉRANO</div>
+                <div class="footer-tagline">"TIMELESS STYLE. SIGNATURE PRESENCE."</div>
+                <p style="color: var(--text-muted); font-size: 0.82rem; line-height: 1.6; max-width: 320px;">
+                  Maison VÉRANO operates atelier workshops in Florence and Geneva, creating limited-production footwear and mechanical timepieces.
+                </p>
+              </div>
+              <div>
+                <h5 class="footer-col-title">SHOP</h5>
+                <ul class="footer-links">
+                  <li><a href="#screen-02">Shoes</a></li>
+                  <li><a href="#screen-03">Watches</a></li>
+                  <li><a href="#screen-02">New Arrivals</a></li>
+                  <li><a href="#screen-03">Collections</a></li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="footer-col-title">HELP</h5>
+                <ul class="footer-links">
+                  <li><a href="#">Contact Atelier</a></li>
+                  <li><a href="#">FAQ</a></li>
+                  <li><a href="#">Shipping & Duties</a></li>
+                  <li><a href="#">Returns & Exchanges</a></li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="footer-col-title">COMPANY</h5>
+                <ul class="footer-links">
+                  <li><a href="#">About Maison</a></li>
+                  <li><a href="#">Journal</a></li>
+                  <li><a href="#">Careers</a></li>
+                  <li><a href="#">Sustainability</a></li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="footer-col-title">LEGAL</h5>
+                <ul class="footer-links">
+                  <li><a href="#">Privacy Policy</a></li>
+                  <li><a href="#">Terms of Service</a></li>
+                  <li><a href="#">Cookie Preferences</a></li>
+                  <li><a href="#">Authenticity Certificate</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-bottom">
+              <span>© 2026 VÉRANO COUTURE INC. ALL RIGHTS RESERVED.</span>
+              <span>CURRENCY: USD ($) • ENGLISH</span>
+            </div>
+          </footer>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 02 — SHOES COLLECTION (Desktop PLP)
+         ===================================================================== -->
+    <section id="screen-02" class="screen-module" data-screen-num="02">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">02</span>
+          <div>
+            <h2 class="screen-module-title">Shoes Collection (PLP)</h2>
+            <p class="screen-module-desc">Desktop product listing page featuring instant faceted filter bar, hover dual-image transitions, color swatches, and 12-item catalog grid.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">PLP Listing</span>
+          <span class="screen-tag">Interactive Filter Engine</span>
+        </div>
+      </div>
+
+      <div class="device-frame-browser">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="browser-dot red"></span><span class="browser-dot yellow"></span><span class="browser-dot green"></span>
+          </div>
+          <div class="browser-url-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            https://www.veranocouture.com/collections/shoes
+          </div>
+          <div class="browser-actions"><span>—</span><span>□</span><span>✕</span></div>
+        </div>
+
+        <div class="storefront-container storefront-light">
+          <!-- Light Mode Store Nav -->
+          <nav class="store-nav light">
+            <div class="store-logo">VÉRANO</div>
+            <ul class="store-nav-links">
+              <li><a href="#screen-01" class="store-nav-link">Home</a></li>
+              <li><a href="#screen-02" class="store-nav-link active">Shoes</a></li>
+              <li><a href="#screen-03" class="store-nav-link">Watches</a></li>
+              <li><a href="#screen-02" class="store-nav-link">New Arrivals</a></li>
+              <li><a href="#screen-03" class="store-nav-link">Collections</a></li>
+            </ul>
+            <div class="store-nav-actions">
+              <button class="store-action-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+              <button class="store-action-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+              <button class="store-action-btn" onclick="scrollToScreen('05')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count-badge">2</span></button>
+            </div>
+          </nav>
+
+          <!-- PLP Header -->
+          <div class="plp-header">
+            <div class="plp-breadcrumbs"><a href="#screen-01">Home</a> / Shoes</div>
+            <h1 class="plp-title">SHOES</h1>
+            <p class="plp-subheading">Refined footwear designed for modern living. Crafted in Tuscany using traditional Goodyear welt and Blake-stitched methods.</p>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="plp-filter-bar">
+            <div class="filter-bar-inner">
+              <div class="filter-chips">
+                <select id="shoeCategoryFilter" class="filter-chip-select">
+                  <option value="ALL">Category: All Silhouettes</option>
+                  <option value="Sneakers">Sneakers</option>
+                  <option value="Loafers">Loafers</option>
+                  <option value="Boots">Chelsea Boots</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Size: EU 40 - 46</option>
+                  <option>EU 40 (US 7.5)</option>
+                  <option>EU 41 (US 8.5)</option>
+                  <option>EU 42 (US 9.5)</option>
+                  <option>EU 43 (US 10.5)</option>
+                  <option>EU 44 (US 11.5)</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Color: All Tones</option>
+                  <option>Warm Ivory</option>
+                  <option>Obsidian Black</option>
+                  <option>Espresso Brown</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Material: Italian Calfskin</option>
+                  <option>Full Grain Leather</option>
+                  <option>Velour Suede</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Price: All Ranges</option>
+                  <option>$150 - $200</option>
+                  <option>$200 - $300</option>
+                </select>
+              </div>
+              <div class="sort-select-wrap">
+                <span>Sort By:</span>
+                <select id="shoeSortSelect" class="sort-select">
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Highest Rated</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Grid: 12 Products -->
+          <div style="max-width: 1440px; margin: 0 auto; padding: 0 3rem;">
+            <div id="shoesProductGrid" class="product-grid-4">
+              <!-- 1 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-sneaker.jpg" alt="VÉRANO Milano Leather Sneaker" class="product-img">
+                  <span class="product-badge">Bestseller</span>
+                  <button class="product-wishlist-btn active" data-product-id="milano-sneaker"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="milano-sneaker">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="milano-sneaker">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Shoes • Sneakers</span>
+                  <h3 class="product-name">VÉRANO Milano Leather Sneaker</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.9 (142)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$189</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#f4f0e8"></span><span class="color-dot" style="background:#111"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-loafer.jpg" alt="VÉRANO Executive Loafer" class="product-img">
+                  <span class="product-badge">Handmade</span>
+                  <button class="product-wishlist-btn" data-product-id="executive-loafer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="executive-loafer">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="executive-loafer">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Shoes • Loafers</span>
+                  <h3 class="product-name">VÉRANO Executive Loafer</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.8 (89)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$229</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#3e2723"></span><span class="color-dot" style="background:#111"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-runner.jpg" alt="VÉRANO Heritage Runner" class="product-img">
+                  <span class="product-badge">New</span>
+                  <button class="product-wishlist-btn" data-product-id="heritage-runner"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="heritage-runner">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="heritage-runner">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Shoes • Sneakers</span>
+                  <h3 class="product-name">VÉRANO Heritage Runner</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.9 (64)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$169</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#111"></span><span class="color-dot" style="background:#ddd"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="images/shoe-chelsea.jpg" alt="VÉRANO Classic Chelsea Boot" class="product-img">
+                  <span class="product-badge">Calfskin</span>
+                  <button class="product-wishlist-btn" data-product-id="classic-chelsea"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="classic-chelsea">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="classic-chelsea">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Shoes • Boots</span>
+                  <h3 class="product-name">VÉRANO Classic Chelsea Boot</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>5.0 (112)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$249</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#111"></span><span class="color-dot" style="background:#5d4037"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="plp-pagination">
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">→</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 03 — WATCHES COLLECTION (Desktop PLP)
+         ===================================================================== -->
+    <section id="screen-03" class="screen-module" data-screen-num="03">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">03</span>
+          <div>
+            <h2 class="screen-module-title">Watches Collection (PLP)</h2>
+            <p class="screen-module-desc">Sophisticated luxury watch listing page showcasing chronographs, automatic calibers, minimal dress watches, and moonphase complications.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Horology Gallery</span>
+          <span class="screen-tag">Dark Editorial Mode</span>
+        </div>
+      </div>
+
+      <div class="device-frame-browser">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="browser-dot red"></span><span class="browser-dot yellow"></span><span class="browser-dot green"></span>
+          </div>
+          <div class="browser-url-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            https://www.veranocouture.com/collections/watches
+          </div>
+          <div class="browser-actions"><span>—</span><span>□</span><span>✕</span></div>
+        </div>
+
+        <div class="storefront-container">
+          <!-- Store Nav Dark -->
+          <nav class="store-nav">
+            <div class="store-logo">VÉRANO</div>
+            <ul class="store-nav-links">
+              <li><a href="#screen-01" class="store-nav-link">Home</a></li>
+              <li><a href="#screen-02" class="store-nav-link">Shoes</a></li>
+              <li><a href="#screen-03" class="store-nav-link active">Watches</a></li>
+              <li><a href="#screen-04" class="store-nav-link">Novelties</a></li>
+              <li><a href="#screen-03" class="store-nav-link">Calibers</a></li>
+            </ul>
+            <div class="store-nav-actions">
+              <button class="store-action-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+              <button class="store-action-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+              <button class="store-action-btn" onclick="scrollToScreen('05')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count-badge">2</span></button>
+            </div>
+          </nav>
+
+          <!-- PLP Header -->
+          <div class="plp-header">
+            <div class="plp-breadcrumbs"><a href="#screen-01">Home</a> / Watches</div>
+            <h1 class="plp-title">WATCHES</h1>
+            <p class="plp-subheading">Precision, craftsmanship and timeless design. Swiss automatic movements housed in marine-grade 316L stainless steel.</p>
+          </div>
+
+          <!-- Watch Filter Bar -->
+          <div class="plp-filter-bar">
+            <div class="filter-bar-inner">
+              <div class="filter-chips">
+                <select id="watchCategoryFilter" class="filter-chip-select">
+                  <option value="ALL">Movement: All Calibers</option>
+                  <option value="Chronographs">Chronograph</option>
+                  <option value="Automatic">Automatic Self-Winding</option>
+                  <option value="Minimal">Minimal Dress</option>
+                  <option value="Luxury">Moonphase Masterpiece</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Case Material: 316L Stainless Steel</option>
+                  <option>18K Rose Gold Plated</option>
+                  <option>Brushed Titanium</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Case Diameter: 38mm - 42mm</option>
+                  <option>38mm Classic</option>
+                  <option>40mm Contemporary</option>
+                  <option>42mm Sport</option>
+                </select>
+                <select class="filter-chip-select">
+                  <option>Strap: Top-Grain Calfskin</option>
+                  <option>Milanese Mesh</option>
+                  <option>Oyster Link Steel</option>
+                </select>
+              </div>
+              <div class="sort-select-wrap">
+                <span>Sort By:</span>
+                <select id="watchSortSelect" class="sort-select">
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Highest Rated</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Watch Grid -->
+          <div style="max-width: 1440px; margin: 0 auto; padding: 0 3rem;">
+            <div id="watchesProductGrid" class="product-grid-4">
+              <!-- Watch 1 -->
+              <div class="product-card" onclick="scrollToScreen('04')">
+                <div class="product-img-wrap">
+                  <img src="images/watch-chrono.jpg" alt="VÉRANO Chronograph Steel" class="product-img">
+                  <span class="product-badge">Flagship</span>
+                  <button class="product-wishlist-btn active" data-product-id="chrono-steel"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="chrono-steel">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="chrono-steel">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Horology • Chronograph</span>
+                  <h3 class="product-name">VÉRANO Chronograph Steel</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.9 (128)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$399</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#c0c0c0"></span><span class="color-dot" style="background:#212121"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Watch 2 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80" alt="VÉRANO Automatic Heritage" class="product-img">
+                  <span class="product-badge">Swiss Caliber</span>
+                  <button class="product-wishlist-btn" data-product-id="auto-heritage"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="auto-heritage">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="auto-heritage">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Horology • Automatic</span>
+                  <h3 class="product-name">VÉRANO Automatic Heritage</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.9 (95)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$549</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#d4af37"></span><span class="color-dot" style="background:#795548"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Watch 3 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="VÉRANO Minimal Gold" class="product-img">
+                  <span class="product-badge">18K Gold Plated</span>
+                  <button class="product-wishlist-btn" data-product-id="minimal-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="minimal-gold">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="minimal-gold">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Horology • Minimal Dress</span>
+                  <h3 class="product-name">VÉRANO Minimal Gold</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>4.8 (73)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$479</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#e5c992"></span><span class="color-dot" style="background:#fff"></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Watch 4 -->
+              <div class="product-card">
+                <div class="product-img-wrap">
+                  <img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=800&q=80" alt="VÉRANO Classic Moonphase" class="product-img">
+                  <span class="product-badge">Complication</span>
+                  <button class="product-wishlist-btn" data-product-id="classic-moonphase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                  <div class="product-quick-actions">
+                    <button class="btn-quick-view" data-product-id="classic-moonphase">Quick View</button>
+                    <button class="btn-quick-add" data-product-id="classic-moonphase">Quick Add</button>
+                  </div>
+                </div>
+                <div class="product-details">
+                  <span class="product-category">Horology • Moonphase</span>
+                  <h3 class="product-name">VÉRANO Classic Moonphase</h3>
+                  <div class="product-rating-row"><span class="stars">★★★★★</span> <span>5.0 (58)</span></div>
+                  <div class="product-price-row">
+                    <span class="product-price">$699</span>
+                    <div class="color-dots"><span class="color-dot" style="background:#1a237e"></span><span class="color-dot" style="background:#424242"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="plp-pagination">
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">→</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 04 — PRODUCT DETAILS (Desktop PDP)
+         ===================================================================== -->
+    <section id="screen-04" class="screen-module" data-screen-num="04">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">04</span>
+          <div>
+            <h2 class="screen-module-title">Product Details (PDP) — VÉRANO Chronograph Steel</h2>
+            <p class="screen-module-desc">High-end product detail page featuring multi-angle studio thumbnails, dynamic price breakdown, specifications table, and expandable accordions.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Flagship PDP</span>
+          <span class="screen-tag">Interactive Gallery</span>
+        </div>
+      </div>
+
+      <div class="device-frame-browser">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="browser-dot red"></span><span class="browser-dot yellow"></span><span class="browser-dot green"></span>
+          </div>
+          <div class="browser-url-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            https://www.veranocouture.com/products/verano-chronograph-steel
+          </div>
+          <div class="browser-actions"><span>—</span><span>□</span><span>✕</span></div>
+        </div>
+
+        <div class="storefront-container">
+          <nav class="store-nav">
+            <div class="store-logo">VÉRANO</div>
+            <ul class="store-nav-links">
+              <li><a href="#screen-01" class="store-nav-link">Home</a></li>
+              <li><a href="#screen-02" class="store-nav-link">Shoes</a></li>
+              <li><a href="#screen-03" class="store-nav-link active">Watches</a></li>
+              <li><a href="#screen-02" class="store-nav-link">New Arrivals</a></li>
+            </ul>
+            <div class="store-nav-actions">
+              <button class="store-action-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+              <button class="store-action-btn" onclick="scrollToScreen('05')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count-badge">2</span></button>
+            </div>
+          </nav>
+
+          <div class="pdp-container">
+            <div style="font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 2rem;">
+              <a href="#screen-01">Home</a> / <a href="#screen-03">Watches</a> / VÉRANO Chronograph Steel
+            </div>
+
+            <div class="pdp-main-grid">
+              <!-- Gallery Left -->
+              <div class="pdp-gallery-wrap">
+                <div class="pdp-thumbs-col">
+                  <div class="pdp-thumb active" data-full-img="images/watch-chrono.jpg">
+                    <img src="images/watch-chrono.jpg" alt="Front View">
+                  </div>
+                  <div class="pdp-thumb" data-full-img="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=300&q=80" alt="Side Angle">
+                  </div>
+                  <div class="pdp-thumb" data-full-img="images/hero.jpg">
+                    <img src="images/hero.jpg" alt="Wrist Shot">
+                  </div>
+                  <div class="pdp-thumb" data-full-img="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=800&q=80">
+                    <img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&w=300&q=80" alt="Detail Macro">
+                  </div>
+                </div>
+
+                <div class="pdp-main-image-wrap">
+                  <img id="pdpMainImage" src="images/watch-chrono.jpg" alt="VÉRANO Chronograph Steel Flagship Shot" class="pdp-main-image">
+                  <span class="product-badge" style="position: absolute; top: 20px; left: 20px;">Limited Edition</span>
+                </div>
+              </div>
+
+              <!-- Info Right -->
+              <div class="pdp-info-col">
+                <span class="pdp-brand-tag">Haute Horlogerie</span>
+                <h1 class="pdp-product-title">VÉRANO CHRONOGRAPH STEEL</h1>
+                
+                <div class="pdp-price-rating-row">
+                  <div class="pdp-price">$399</div>
+                  <div class="product-rating-row" style="margin-bottom: 0;">
+                    <span class="stars">★★★★★</span>
+                    <span>4.9 (128 reviews)</span>
+                  </div>
+                </div>
+
+                <p class="pdp-description">
+                  Precision-engineered stainless steel chronograph combining contemporary proportions with timeless detailing. Features triple sunken sub-dials, date aperture at 4:30, and anti-reflective coated sapphire crystal.
+                </p>
+
+                <!-- Color Selection -->
+                <div class="pdp-option-group">
+                  <div class="pdp-option-header">
+                    <span>Color: <strong>Steel / Black Dial</strong></span>
+                    <span style="color: var(--accent-champagne);">In Stock • Ships Tomorrow</span>
+                  </div>
+                  <div class="pdp-color-swatches">
+                    <button class="pdp-color-btn active" title="Steel / Black"><span style="background: #2b2c30;"></span></button>
+                    <button class="pdp-color-btn" title="Rose Gold / Sunburst"><span style="background: #d4af37;"></span></button>
+                    <button class="pdp-color-btn" title="Midnight Obsidian"><span style="background: #09090b;"></span></button>
+                  </div>
+                </div>
+
+                <!-- Quantity & Actions -->
+                <div class="pdp-qty-cta-row">
+                  <div class="qty-counter">
+                    <button id="pdpQtyDec" class="qty-btn">-</button>
+                    <span id="pdpQtyVal" class="qty-val">1</span>
+                    <button id="pdpQtyInc" class="qty-btn">+</button>
+                  </div>
+                  <button class="btn-add-to-bag" data-product-id="chrono-steel">ADD TO BAG</button>
+                  <button class="product-wishlist-btn active" style="position: static; width: 48px; height: 48px; border-radius: var(--radius-sm); border: 1px solid var(--border-dark-hover);" data-product-id="chrono-steel"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                </div>
+
+                <button class="btn-buy-now" onclick="scrollToScreen('06')">BUY IT NOW</button>
+
+                <!-- Accordions -->
+                <div class="pdp-accordion-list">
+                  <!-- Specs -->
+                  <div class="pdp-accordion-item open">
+                    <button class="pdp-accordion-trigger">
+                      <span>Product Specifications</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="pdp-accordion-body">
+                      <table class="specs-table">
+                        <tr><td>Movement</td><td>Automatic Chronograph (28,800 vph)</td></tr>
+                        <tr><td>Case</td><td>316L Stainless Steel (40mm diameter)</td></tr>
+                        <tr><td>Crystal</td><td>Curved Scratch-Resistant Sapphire</td></tr>
+                        <tr><td>Water Resistance</td><td>100M / 10 ATM</td></tr>
+                        <tr><td>Strap</td><td>Premium Italian Calfskin (20mm lug)</td></tr>
+                      </table>
+                    </div>
+                  </div>
+
+                  <!-- Materials -->
+                  <div class="pdp-accordion-item">
+                    <button class="pdp-accordion-trigger">
+                      <span>Materials & Craftsmanship</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="pdp-accordion-body">
+                      Machined from cold-forged 316L medical-grade stainless steel with mirror-polished bevels and satin-brushed case flanks. The strap is vegetable-tanned in Florence with natural non-toxic aniline dyes.
+                    </div>
+                  </div>
+
+                  <!-- Shipping & Delivery -->
+                  <div class="pdp-accordion-item">
+                    <button class="pdp-accordion-trigger">
+                      <span>Shipping & Complimentary Delivery</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="pdp-accordion-body">
+                      Complimentary tracked express courier delivery included worldwide. All orders arrive in our signature wooden gift box with velvet travel pouch and stamped certificate of authenticity.
+                    </div>
+                  </div>
+
+                  <!-- Returns & Warranty -->
+                  <div class="pdp-accordion-item">
+                    <button class="pdp-accordion-trigger">
+                      <span>5-Year International Warranty & Returns</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="pdp-accordion-body">
+                      Every timepiece is covered by our comprehensive 5-Year International Warranty against mechanical defects. 30-day hassle-free returns with prepaid shipping.
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Related Products 4-Grid -->
+            <div style="border-top: 1px solid var(--border-dark); padding-top: 4rem;">
+              <div class="section-header-row">
+                <h2 class="section-title">YOU MAY ALSO DESIRE</h2>
+                <span class="section-view-all">Curated Complements</span>
+              </div>
+              <div class="product-grid-4">
+                <div class="product-card">
+                  <div class="product-img-wrap"><img src="images/shoe-sneaker.jpg" alt="Sneaker" class="product-img"></div>
+                  <div class="product-details">
+                    <span class="product-category">Footwear</span>
+                    <h3 class="product-name">Milano Leather Sneaker</h3>
+                    <div class="product-price-row"><span class="product-price">$189</span></div>
+                  </div>
+                </div>
+                <div class="product-card">
+                  <div class="product-img-wrap"><img src="images/shoe-loafer.jpg" alt="Loafer" class="product-img"></div>
+                  <div class="product-details">
+                    <span class="product-category">Footwear</span>
+                    <h3 class="product-name">Executive Loafer</h3>
+                    <div class="product-price-row"><span class="product-price">$229</span></div>
+                  </div>
+                </div>
+                <div class="product-card">
+                  <div class="product-img-wrap"><img src="images/shoe-runner.jpg" alt="Runner" class="product-img"></div>
+                  <div class="product-details">
+                    <span class="product-category">Footwear</span>
+                    <h3 class="product-name">Heritage Runner</h3>
+                    <div class="product-price-row"><span class="product-price">$169</span></div>
+                  </div>
+                </div>
+                <div class="product-card">
+                  <div class="product-img-wrap"><img src="images/shoe-chelsea.jpg" alt="Boot" class="product-img"></div>
+                  <div class="product-details">
+                    <span class="product-category">Footwear</span>
+                    <h3 class="product-name">Classic Chelsea Boot</h3>
+                    <div class="product-price-row"><span class="product-price">$249</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 05 — SHOPPING CART (Desktop)
+         ===================================================================== -->
+    <section id="screen-05" class="screen-module" data-screen-num="05">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">05</span>
+          <div>
+            <h2 class="screen-module-title">Shopping Cart Experience</h2>
+            <p class="screen-module-desc">Real-time reactive cart calculation, quantity increments, live promotional code redemption (e.g. VERANO10), and order summary breakdown.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Cart Page</span>
+          <span class="screen-tag">Live Calculations</span>
+        </div>
+      </div>
+
+      <div class="device-frame-browser">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="browser-dot red"></span><span class="browser-dot yellow"></span><span class="browser-dot green"></span>
+          </div>
+          <div class="browser-url-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            https://www.veranocouture.com/cart
+          </div>
+          <div class="browser-actions"><span>—</span><span>□</span><span>✕</span></div>
+        </div>
+
+        <div class="storefront-container">
+          <nav class="store-nav">
+            <div class="store-logo">VÉRANO</div>
+            <ul class="store-nav-links">
+              <li><a href="#screen-01" class="store-nav-link">Home</a></li>
+              <li><a href="#screen-02" class="store-nav-link">Shoes</a></li>
+              <li><a href="#screen-03" class="store-nav-link">Watches</a></li>
+            </ul>
+            <div class="store-nav-actions">
+              <span style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-champagne);">🔒 256-Bit SSL Encrypted</span>
+            </div>
+          </nav>
+
+          <div class="cart-page-container">
+            <h1 class="cart-page-title">YOUR BAG</h1>
+
+            <div class="cart-layout-grid">
+              <!-- Cart Line Items -->
+              <div>
+                <div class="cart-table-header">
+                  <span>Product</span>
+                  <span>Price</span>
+                  <span>Quantity</span>
+                  <span style="text-align: right;">Total</span>
+                </div>
+
+                <div id="cartItemsList">
+                  <!-- Populated by app.js -->
+                </div>
+
+                <div style="margin-top: 2rem; display: flex; justify-content: space-between; align-items: center;">
+                  <button class="btn-store-secondary" onclick="scrollToScreen('02')">← CONTINUE SHOPPING</button>
+                  <span style="font-size: 0.8rem; color: var(--accent-champagne);">✓ Free Worldwide Shipping Qualified</span>
+                </div>
+              </div>
+
+              <!-- Order Summary Card -->
+              <div>
+                <div class="cart-summary-card">
+                  <h3 class="cart-summary-title">ORDER SUMMARY</h3>
+                  
+                  <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="summarySubtotal" style="color: #fff;">$588</strong>
+                  </div>
+                  <div class="summary-line">
+                    <span>Shipping (Express Courier)</span>
+                    <strong style="color: var(--accent-champagne);">FREE</strong>
+                  </div>
+                  <div class="summary-line">
+                    <span>Estimated Tax (8%)</span>
+                    <strong id="summaryTax" style="color: #fff;">$47</strong>
+                  </div>
+                  <div class="summary-line total">
+                    <span>Total</span>
+                    <strong id="summaryTotal" style="color: var(--accent-champagne);">$635</strong>
+                  </div>
+
+                  <!-- Promo Input -->
+                  <div class="promo-form">
+                    <input id="cartPromoInput" type="text" placeholder="ENTER PROMO CODE (e.g. VERANO10)" class="promo-input">
+                    <button id="btnApplyPromo" class="btn-apply-promo">APPLY</button>
+                  </div>
+
+                  <button class="btn-store-primary" style="width: 100%; padding: 1.1rem;" onclick="scrollToScreen('06')">
+                    PROCEED TO CHECKOUT
+                  </button>
+
+                  <div class="cart-trust-badges">
+                    <div class="cart-trust-badge">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                      <span>Guaranteed Secure Checkout</span>
+                    </div>
+                    <div class="cart-trust-badge">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                      <span>Complimentary Global Express Delivery</span>
+                    </div>
+                    <div class="cart-trust-badge">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                      <span>30-Day Effortless Returns & Exchanges</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 06 — CHECKOUT (Desktop)
+         ===================================================================== -->
+    <section id="screen-06" class="screen-module" data-screen-num="06">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">06</span>
+          <div>
+            <h2 class="screen-module-title">Checkout Experience</h2>
+            <p class="screen-module-desc">Polished luxury checkout flow with breadcrumb stepper (Information → Shipping → Payment), express payment methods, and trust badges.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Checkout Funnel</span>
+          <span class="screen-tag">Conversion Optimized</span>
+        </div>
+      </div>
+
+      <div class="device-frame-browser">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="browser-dot red"></span><span class="browser-dot yellow"></span><span class="browser-dot green"></span>
+          </div>
+          <div class="browser-url-bar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            https://www.veranocouture.com/checkout/step-2
+          </div>
+          <div class="browser-actions"><span>—</span><span>□</span><span>✕</span></div>
+        </div>
+
+        <div class="checkout-container">
+          <!-- Form Side Left -->
+          <div class="checkout-form-side">
+            <div class="checkout-header">
+              <div class="store-logo" style="font-size: 1.6rem;">VÉRANO</div>
+              <div class="checkout-stepper">
+                <span class="step-item done">1. Information <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="9 18 15 12 9 6"/></svg></span>
+                <span class="step-item done">2. Shipping <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="9 18 15 12 9 6"/></svg></span>
+                <span class="step-item active">3. Payment</span>
+              </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="checkout-section-title">CONTACT INFORMATION</div>
+            <div class="form-field">
+              <label>Email Address</label>
+              <input type="email" value="alexander.wright@luxuryholding.com" class="form-input">
+            </div>
+            <label class="checkbox-wrap">
+              <input type="checkbox" checked style="accent-color: var(--accent-champagne);">
+              <span>Email me with news, VIP private drops, and exclusive offers</span>
+            </label>
+
+            <!-- Shipping Address -->
+            <div class="checkout-section-title">SHIPPING ADDRESS</div>
+            <div class="form-grid-2">
+              <div class="form-field"><label>First Name</label><input type="text" value="Alexander" class="form-input"></div>
+              <div class="form-field"><label>Last Name</label><input type="text" value="Wright" class="form-input"></div>
+            </div>
+            <div class="form-field"><label>Address</label><input type="text" value="740 Park Avenue" class="form-input"></div>
+            <div class="form-field"><label>Apartment, Suite, Unit</label><input type="text" value="Penthouse B" class="form-input"></div>
+            <div class="form-grid-2">
+              <div class="form-field"><label>City</label><input type="text" value="New York" class="form-input"></div>
+              <div class="form-field"><label>State / ZIP</label><input type="text" value="NY 10021" class="form-input"></div>
+            </div>
+
+            <!-- Delivery Method -->
+            <div class="checkout-section-title">DELIVERY METHOD</div>
+            <div class="shipping-option-card">
+              <div>
+                <strong>Standard White-Glove Delivery</strong>
+                <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.2rem;">Estimated arrival: 3–5 Business Days (Tracked)</div>
+              </div>
+              <strong style="color: var(--accent-champagne);">FREE</strong>
+            </div>
+
+            <!-- Payment Method -->
+            <div class="checkout-section-title">PAYMENT METHOD</div>
+            <div class="payment-method-tabs">
+              <div class="payment-tab active">💳 Credit Card</div>
+              <div class="payment-tab"> Apple Pay</div>
+              <div class="payment-tab">Klarna Pay in 4</div>
+            </div>
+
+            <div class="form-field"><label>Card Number</label><input type="text" value="•••• •••• •••• 4291" class="form-input"></div>
+            <div class="form-grid-2">
+              <div class="form-field"><label>Expiration Date</label><input type="text" value="08 / 29" class="form-input"></div>
+              <div class="form-field"><label>Security Code (CVV)</label><input type="password" value="•••" class="form-input"></div>
+            </div>
+            <div class="form-field"><label>Name on Card</label><input type="text" value="ALEXANDER WRIGHT" class="form-input"></div>
+
+            <button id="btnPlaceOrder" class="btn-store-primary" style="width: 100%; margin-top: 1.5rem; padding: 1.15rem;">
+              PLACE ORDER &bull; $635.00
+            </button>
+
+            <div style="display: flex; justify-content: center; gap: 1.5rem; margin-top: 1.5rem; font-size: 0.72rem; color: var(--text-muted);">
+              <span>🔒 256-Bit SSL Encrypted</span>
+              <span>✓ Official Authenticity Guaranteed</span>
+              <span>✓ 30-Day Easy Returns</span>
+            </div>
+          </div>
+
+          <!-- Summary Side Right -->
+          <div class="checkout-summary-side">
+            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: #fff; margin-bottom: 1.5rem;">ORDER SUMMARY (2)</h3>
+            
+            <div id="checkoutItemsList" class="checkout-items-list">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div style="display: flex; gap: 0.5rem; margin-bottom: 2rem;">
+              <input type="text" placeholder="Gift card or discount code" class="form-input" style="flex: 1;">
+              <button class="btn-secondary-luxury" style="padding: 0 1.2rem;">Apply</button>
+            </div>
+
+            <div class="summary-line"><span>Subtotal</span><strong id="checkoutSubtotal" style="color: #fff;">$588</strong></div>
+            <div class="summary-line"><span>Shipping</span><strong style="color: var(--accent-champagne);">FREE</strong></div>
+            <div class="summary-line"><span>Taxes</span><strong id="checkoutTax" style="color: #fff;">$47</strong></div>
+            <div class="summary-line total"><span>Total Due</span><strong id="checkoutTotal" style="color: var(--accent-champagne); font-size: 1.4rem;">$635.00</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 07 — MOBILE HOMEPAGE (iPhone 15 Pro Frame)
+         ===================================================================== -->
+    <section id="screen-07" class="screen-module" data-screen-num="07">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">07</span>
+          <div>
+            <h2 class="screen-module-title">Mobile Responsive Flagship (iPhone View)</h2>
+            <p class="screen-module-desc">Mobile experience inside realistic smartphone mockup with Dynamic Island, horizontal scrolling category pills, 2-column touch cards, and stacked editorial modules.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Mobile 390px</span>
+          <span class="screen-tag">Touch Gestures</span>
+        </div>
+      </div>
+
+      <div class="mobile-presentation-container">
+        <div class="smartphone-frame">
+          <div class="smartphone-inner">
+            
+            <!-- Dynamic Island -->
+            <div class="dynamic-island">
+              <span class="island-camera"></span>
+              <span class="island-sensor"></span>
+            </div>
+
+            <!-- Status Bar -->
+            <div class="mobile-status-bar">
+              <span>9:41</span>
+              <div style="display: flex; gap: 4px; align-items: center;">
+                <span>5G</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="7" width="18" height="11" rx="2"/><path d="M22 11v3"/></svg>
+              </div>
+            </div>
+
+            <!-- Scrollable Body -->
+            <div class="mobile-scroll-body">
+              
+              <!-- Mobile Header -->
+              <div class="mobile-header">
+                <button title="Menu" style="color: #fff;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+                <div class="mobile-logo">VÉRANO</div>
+                <div style="display: flex; gap: 12px;">
+                  <button title="Search" style="color: #fff;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+                  <button onclick="scrollToScreen('05')" title="Bag" style="color: #fff; position: relative;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/></svg><span class="cart-count-badge" style="width: 14px; height: 14px; font-size: 0.55rem; top: -4px; right: -6px;">2</span></button>
+                </div>
+              </div>
+
+              <!-- Mobile Hero Block -->
+              <div class="mobile-hero-block">
+                <div class="mobile-hero-overlay"></div>
+                <div class="mobile-hero-content">
+                  <span style="font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--accent-champagne); display: block; margin-bottom: 0.5rem;">Collection 2026</span>
+                  <h2 class="mobile-hero-title">TIMELESS STYLE.<br>UNFORGETTABLE PRESENCE.</h2>
+                  <div class="mobile-hero-btns">
+                    <button class="btn-mobile-hero light" onclick="scrollToScreen('02')">SHOP SHOES</button>
+                    <button class="btn-mobile-hero outline" onclick="scrollToScreen('03')">SHOP WATCHES</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Horizontal Category Scroll -->
+              <div style="padding: 1.5rem 1.2rem 0.5rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-champagne); font-weight: 600;">
+                DISCOVER COLLECTIONS
+              </div>
+              <div class="mobile-horiz-scroll">
+                <div class="mobile-cat-pill" onclick="scrollToScreen('02')">
+                  <img src="images/shoe-sneaker.jpg" alt="Shoes">
+                  <span>Shoes</span>
+                </div>
+                <div class="mobile-cat-pill" onclick="scrollToScreen('03')">
+                  <img src="images/watch-chrono.jpg" alt="Watches">
+                  <span>Watches</span>
+                </div>
+                <div class="mobile-cat-pill" onclick="scrollToScreen('04')">
+                  <img src="images/shoe-runner.jpg" alt="New Arrivals">
+                  <span>New In</span>
+                </div>
+              </div>
+
+              <!-- Featured Products 2-Column Mobile Grid -->
+              <div style="padding: 1rem 1.2rem 0.5rem; display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-family: var(--font-serif); font-size: 1.4rem; color: #fff;">Curated For You</span>
+                <span style="font-size: 0.68rem; color: var(--accent-champagne); text-transform: uppercase;">View All</span>
+              </div>
+              <div class="mobile-grid-2">
+                <div class="mobile-product-card" onclick="scrollToScreen('04')">
+                  <img src="images/watch-chrono.jpg" alt="Watch" class="mobile-product-thumb">
+                  <div class="mobile-product-info">
+                    <div class="mobile-product-name">Chronograph Steel</div>
+                    <div class="mobile-product-price">$399</div>
+                  </div>
+                </div>
+                <div class="mobile-product-card">
+                  <img src="images/shoe-sneaker.jpg" alt="Sneaker" class="mobile-product-thumb">
+                  <div class="mobile-product-info">
+                    <div class="mobile-product-name">Milano Sneaker</div>
+                    <div class="mobile-product-price">$189</div>
+                  </div>
+                </div>
+                <div class="mobile-product-card">
+                  <img src="images/shoe-loafer.jpg" alt="Loafer" class="mobile-product-thumb">
+                  <div class="mobile-product-info">
+                    <div class="mobile-product-name">Executive Loafer</div>
+                    <div class="mobile-product-price">$229</div>
+                  </div>
+                </div>
+                <div class="mobile-product-card">
+                  <img src="images/shoe-chelsea.jpg" alt="Chelsea" class="mobile-product-thumb">
+                  <div class="mobile-product-info">
+                    <div class="mobile-product-name">Chelsea Boot</div>
+                    <div class="mobile-product-price">$249</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile Editorial Stack -->
+              <div style="padding: 2rem 1.2rem; background: var(--bg-surface); border-top: 1px solid var(--border-dark);">
+                <span style="font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-champagne);">Horology</span>
+                <h3 style="font-family: var(--font-serif); font-size: 1.6rem; color: #fff; margin: 0.4rem 0 0.8rem;">CRAFTED TO MARK EVERY MOMENT.</h3>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.2rem;">Precision engineering meets timeless Swiss calibers designed for every defining moment.</p>
+                <button class="btn-mobile-hero light" style="width: 100%;" onclick="scrollToScreen('03')">EXPLORE WATCHES</button>
+              </div>
+
+              <!-- Mobile Newsletter -->
+              <div style="padding: 2.5rem 1.2rem; text-align: center; border-top: 1px solid var(--border-dark);">
+                <h4 style="font-family: var(--font-serif); font-size: 1.4rem; color: #fff;">JOIN THE INNER CIRCLE</h4>
+                <p style="font-size: 0.78rem; color: var(--text-secondary); margin: 0.4rem 0 1rem;">Receive private invitations to confidential releases.</p>
+                <input type="email" placeholder="Enter your email" class="form-input" style="width: 100%; margin-bottom: 0.6rem; font-size: 0.8rem;">
+                <button class="btn-mobile-hero light" style="width: 100%;">SUBSCRIBE</button>
+              </div>
+
+              <!-- Mobile Footer -->
+              <div style="padding: 1.5rem 1.2rem; background: #060708; font-size: 0.7rem; color: var(--text-muted); text-align: center; border-top: 1px solid var(--border-dark);">
+                <div class="mobile-logo" style="margin-bottom: 0.5rem;">VÉRANO</div>
+                <p>© 2026 VÉRANO COUTURE INC.</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCREEN 08 — MOBILE PRODUCT PAGE (iPhone 15 Pro Frame)
+         ===================================================================== -->
+    <section id="screen-08" class="screen-module" data-screen-num="08">
+      <div class="screen-module-header">
+        <div class="screen-title-wrap">
+          <span class="screen-number">08</span>
+          <div>
+            <h2 class="screen-module-title">Mobile Product Details (PDP) with Sticky CTA</h2>
+            <p class="screen-module-desc">Mobile-optimized product page with touch carousel gallery, quick specs drawer, verified client ratings, and fixed bottom purchase bar.</p>
+          </div>
+        </div>
+        <div class="screen-badges">
+          <span class="screen-tag">Mobile PDP</span>
+          <span class="screen-tag">Sticky Purchase Bar</span>
+        </div>
+      </div>
+
+      <div class="mobile-presentation-container">
+        <div class="smartphone-frame">
+          <div class="smartphone-inner">
+            
+            <!-- Dynamic Island -->
+            <div class="dynamic-island">
+              <span class="island-camera"></span>
+              <span class="island-sensor"></span>
+            </div>
+
+            <!-- Status Bar -->
+            <div class="mobile-status-bar">
+              <span>9:41</span>
+              <div style="display: flex; gap: 4px; align-items: center;">
+                <span>5G</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="7" width="18" height="11" rx="2"/><path d="M22 11v3"/></svg>
+              </div>
+            </div>
+
+            <!-- Mobile Top Bar -->
+            <div class="mobile-header">
+              <button onclick="scrollToScreen('07')" title="Back" style="color: #fff;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+              <div class="mobile-logo">VÉRANO</div>
+              <div style="display: flex; gap: 12px;">
+                <button title="Share" style="color: #fff;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button>
+                <button onclick="scrollToScreen('05')" title="Bag" style="color: #fff; position: relative;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/></svg><span class="cart-count-badge" style="width: 14px; height: 14px; font-size: 0.55rem; top: -4px; right: -6px;">2</span></button>
+              </div>
+            </div>
+
+            <!-- Mobile PDP Scrollable Body -->
+            <div class="mobile-scroll-body">
+              <!-- Full-Width Mobile Image -->
+              <div style="position: relative; aspect-ratio: 1 / 1; background: #141518;">
+                <img src="images/watch-chrono.jpg" alt="VÉRANO Chronograph Steel" style="width: 100%; height: 100%; object-fit: cover;">
+                <span class="product-badge" style="position: absolute; top: 12px; left: 12px; font-size: 0.6rem;">Limited Caliber</span>
+              </div>
+
+              <!-- Product Details -->
+              <div style="padding: 1.2rem;">
+                <span style="font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-champagne);">Swiss Automatic Chronograph</span>
+                <h1 style="font-family: var(--font-serif); font-size: 1.8rem; color: #fff; margin: 0.3rem 0 0.6rem; font-weight: 300;">VÉRANO CHRONOGRAPH STEEL</h1>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                  <span style="font-size: 1.4rem; font-weight: 700; color: #fff;">$399</span>
+                  <div style="font-size: 0.75rem; color: var(--text-secondary);"><span style="color: var(--accent-gold);">★★★★★</span> 4.9 (128)</div>
+                </div>
+
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.2rem;">
+                  Precision-engineered stainless steel chronograph combining contemporary proportions with timeless detailing. Cold-forged 316L case.
+                </p>
+
+                <!-- Color selector -->
+                <div style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 0.5rem;">
+                  Color: Steel / Obsidian
+                </div>
+                <div class="pdp-color-swatches" style="margin-bottom: 1.5rem;">
+                  <button class="pdp-color-btn active"><span style="background: #2b2c30;"></span></button>
+                  <button class="pdp-color-btn"><span style="background: #d4af37;"></span></button>
+                  <button class="pdp-color-btn"><span style="background: #09090b;"></span></button>
+                </div>
+
+                <!-- Expandable Accordions on Mobile -->
+                <div class="pdp-accordion-list" style="margin-bottom: 1.5rem;">
+                  <div class="pdp-accordion-item open">
+                    <button class="pdp-accordion-trigger" style="font-size: 0.75rem;">
+                      <span>Specifications</span>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="pdp-accordion-body" style="font-size: 0.8rem;">
+                      Movement: Auto Chrono 28,800 vph<br>
+                      Case: 316L Stainless Steel (40mm)<br>
+                      Crystal: Anti-Reflective Sapphire<br>
+                      Water Resistance: 100M (10 ATM)
+                    </div>
+                  </div>
+                  <div class="pdp-accordion-item">
+                    <button class="pdp-accordion-trigger" style="font-size: 0.75rem;">
+                      <span>Shipping & Returns</span>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="pdp-accordion-body" style="font-size: 0.8rem;">
+                      Free express delivery (2–4 days). 30-day effortless returns with prepaid labels.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Reviews summary -->
+                <div style="background: var(--bg-surface); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-dark); margin-bottom: 2rem;">
+                  <div style="font-size: 0.75rem; font-weight: 600; color: #fff; margin-bottom: 0.4rem;">Customer Feedback (128)</div>
+                  <p style="font-size: 0.78rem; color: var(--text-secondary); font-style: italic;">"Incredible build quality and flawless sapphire dome." — Alex M.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sticky Bottom Mobile CTA -->
+            <div class="mobile-sticky-bar">
+              <div class="mobile-sticky-price">
+                $399
+                <small>FREE WORLDWIDE SHIPPING</small>
+              </div>
+              <button class="btn-mobile-sticky-add" data-product-id="chrono-steel">ADD TO BAG</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       QUICK VIEW MODAL
+       ========================================================================= -->
+  <div id="quickViewModal" class="modal-overlay">
+    <div class="modal-content-card">
+      <button id="closeQuickView" class="modal-close-btn">&times;</button>
+      <div style="display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem;">
+        <div style="aspect-ratio: 1/1; background: #0c0d0e; border-radius: var(--radius-sm); overflow: hidden;">
+          <img id="qvImage" src="images/watch-chrono.jpg" alt="Quick View" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div style="display: flex; flex-direction: column; justify-content: center;">
+          <span id="qvCategory" style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent-champagne); font-weight: 600;">Timepiece</span>
+          <h2 id="qvTitle" style="font-family: var(--font-serif); font-size: 2rem; color: #fff; margin: 0.3rem 0 0.8rem; font-weight: 400;">Product Title</h2>
+          <div id="qvPrice" style="font-size: 1.4rem; font-weight: 700; color: var(--accent-champagne); margin-bottom: 1rem;">$399</div>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem;">
+            Designed with attention to every detail. Premium materials, considered silhouettes and effortless luxury.
+          </p>
+          <div style="display: flex; gap: 1rem;">
+            <button id="qvAddBtn" class="btn-store-primary" style="flex: 1;" data-product-id="chrono-steel">ADD TO BAG</button>
+            <button class="btn-secondary-luxury" onclick="document.getElementById('quickViewModal').classList.remove('active'); scrollToScreen('04');">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Element -->
+  <div id="toastNotice" class="toast-notice"></div>
+
+  <!-- Interactive Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
